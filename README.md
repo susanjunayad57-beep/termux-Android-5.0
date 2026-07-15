@@ -1,0 +1,1 @@
+# termux-Android-5.0
